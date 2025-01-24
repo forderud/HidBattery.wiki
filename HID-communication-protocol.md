@@ -5,7 +5,7 @@ From https://www.usb.org/hid that links to [Device Class Definition for Human In
 
 ## Sample HID implementation
 ### HID feature report
-HIDPowerDevice [GET FEATURE](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L172) request handling:
+HidBattery [GET FEATURE](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L172) request handling:
 ```
 if (pluggedInterface != setup.wIndex)
     return false; // incorrect interface
@@ -35,7 +35,7 @@ Underlying Arduino [int USB_SendControl(u8 flags, const void* d, int len)](https
 
 
 ### HID input reports
-HIDPowerDevice [SendReport](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L143) impl:
+HidBattery [SendReport](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L143) impl:
 ```
 #define TRANSFER_RELEASE	0x40
 
