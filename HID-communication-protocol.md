@@ -5,7 +5,7 @@ From https://www.usb.org/hid that links to [Device Class Definition for Human In
 
 ## Sample HID implementation
 ### HID feature report
-HIDPowerDevice [GET FEATURE](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L199) request handling:
+HIDPowerDevice [GET FEATURE](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L172) request handling:
 ```
 if (pluggedInterface != setup.wIndex)
     return false; // incorrect interface
