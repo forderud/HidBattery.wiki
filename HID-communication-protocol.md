@@ -35,7 +35,7 @@ Underlying Arduino [int USB_SendControl(u8 flags, const void* d, int len)](https
 
 
 ### HID input reports
-HIDPowerDevice [SendReport](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L169) impl:
+HIDPowerDevice [SendReport](https://github.com/forderud/HidBattery/blob/master/src/HID/HID.cpp#L143) impl:
 ```
 #define TRANSFER_RELEASE	0x40
 
