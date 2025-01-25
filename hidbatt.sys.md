@@ -1,7 +1,14 @@
 
 ![image](https://github.com/user-attachments/assets/de75b6cb-2820-4cf1-9822-f8e58bd88e89)
 
+## Ghidra setup
+Resources:
+* [Ghidra](https://github.com/NationalSecurityAgency/ghidra/releases) download
+* JDK: ??
+* Windows data types: https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
 
+
+## Decompiled driver
 ```
 typedef unsigned char   undefined;
 
