@@ -7,6 +7,9 @@ Resources:
 * JDK: ??
 * Windows data types: https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
 
+## Battery driver
+[Writing Battery Miniclass Drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers)
+
 
 ## Decompiled driver
 ```
