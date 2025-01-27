@@ -11,8 +11,13 @@ Extra datatypes
 * https://github.com/eversinc33/ghidra-WDF-gdt
 * https://github.com/Cisco-Talos/Windows-drivers-GDT-file (untested)
 
-Add HID types:
-* https://github.com/NationalSecurityAgency/ghidra/blob/master/Ghidra/Features/Base/data/parserprofiles/VisualStudio22_64.prf
+## Ghidra HID support
+Problem: [HidP_GetCaps](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getcaps) arguments not recognized.
+
+Action:
+* Update Ghidra [VisualStudio22_64.prf](https://github.com/NationalSecurityAgency/ghidra/blob/master/Ghidra/Features/Base/data/parserprofiles/VisualStudio22_64.prf) with `Hidclass.h` and regenerate the GDT file.
+
+Documentation:
 * https://medium.com/@clearbluejar/everyday-ghidra-ghidra-data-types-when-to-create-custom-gdts-part-1-143fe45777eb
 * https://medium.com/@clearbluejar/everyday-ghidra-ghidra-data-types-creating-custom-gdts-from-windows-headers-part-2-39b8121e1d82
 
