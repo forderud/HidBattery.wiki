@@ -5,7 +5,10 @@
 Resources:
 * [Ghidra](https://github.com/NationalSecurityAgency/ghidra/releases) download
 * JDK: ??
-* Windows data types: https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
+
+Extra datatypes 
+* https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
+* https://github.com/eversinc33/ghidra-WDF-gdt
 * https://github.com/Cisco-Talos/Windows-drivers-GDT-file (untested)
 
 ## Battery driver
