@@ -22,8 +22,9 @@ Documentation:
 
 hidp_types.c:
 ```
-#include <ntdef.h>
-#include <hidusage.h>
+#include <minwindef.h> // for HMODULE
+#include <ntdef.h> // for USHORT
+#include <hidusage.h> // for USAGE
 #include <hidpi.h>
 #include <hidclass.h>
 ```
