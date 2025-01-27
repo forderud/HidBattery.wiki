@@ -34,6 +34,7 @@ generate.bat:
 cl /P /EP /I "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\km" hidp_types.c /D _WIN64 /D _AMD64_ /D AMD64 /showIncludes
 ```
 
+Remove all __declspecs -> `__declspec\([^\)]+\)+` (Replace with empty string)
 
 
 ## Battery driver
