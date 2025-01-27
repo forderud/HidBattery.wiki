@@ -22,6 +22,8 @@ Documentation:
 
 hidp_types.c:
 ```
+#include <ntdef.h>
+#include <hidusage.h>
 #include <hidpi.h>
 #include <hidclass.h>
 ```
