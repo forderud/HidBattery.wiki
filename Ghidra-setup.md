@@ -20,5 +20,18 @@ Documentation:
 * https://medium.com/@clearbluejar/everyday-ghidra-ghidra-data-types-when-to-create-custom-gdts-part-1-143fe45777eb
 * https://medium.com/@clearbluejar/everyday-ghidra-ghidra-data-types-creating-custom-gdts-from-windows-headers-part-2-39b8121e1d82
 
+hidp_types.c:
+```
+#include <hidpi.h>
+#include <hidclass.h>
+```
+
+generate.bat:
+```
+cl /P /EP /I "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\km" hidp_types.c /D _WIN64 /D _AMD64_ /D AMD64 /showIncludes
+```
+
+
+
 ## Battery driver
 [Writing Battery Miniclass Drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers)
