@@ -7,9 +7,9 @@ Resources:
 * JDK: ??
 
 Extra datatypes 
-* https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
-* https://github.com/eversinc33/ghidra-WDF-gdt
-* https://github.com/Cisco-Talos/Windows-drivers-GDT-file (untested)
+* Download `ntddk_64.gdt` from https://github.com/0x6d696368/ghidra-data/tree/master/typeinfo
+* ~~https://github.com/eversinc33/ghidra-WDF-gdt~~ (untested)
+* ~~https://github.com/Cisco-Talos/Windows-drivers-GDT-file~~ (untested)
 
 ## Add Ghidra HID support
 **Problem**: [HidP_GetCaps](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getcaps) arguments not recognized.
