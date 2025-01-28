@@ -27,6 +27,7 @@ hidp_types.c:
 #include <hidusage.h> // for USAGE
 #include <hidpi.h>
 #include <hidclass.h>
+#include <poclass.h> // for BATTERY_STATUS
 ```
 
 generate.bat:
