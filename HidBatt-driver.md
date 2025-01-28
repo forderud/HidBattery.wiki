@@ -23,6 +23,9 @@ Kernel-mode `HidP_Xxx` functions:
 User-mode `HidD_Xxx` functions are _not_ available from drivers.
 
 
+## Idea
+Make a `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID Usage query.
+
 ## HidBatt.inf
 ```
 
