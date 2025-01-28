@@ -9,7 +9,7 @@ NTSTATUS DriverEntry(
 
 ## HID functions called
 * [HidP_GetCaps](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getcaps)
-* HidP_GetLinkCollectionNodes
+* [HidP_GetLinkCollectionNodes](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getlinkcollectionnodes)
 * HidP_GetUsageValue
 * HidP_MaxUsageListLength
 * HidP_GetUsages
