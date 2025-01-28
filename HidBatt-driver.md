@@ -1,5 +1,5 @@
 ## DriverEntry
-[Signuaure](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/driverentry-for-kmdf-drivers):
+[Signature](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/driverentry-for-kmdf-drivers):
 ```
 NTSTATUS DriverEntry(
   _In_ PDRIVER_OBJECT  DriverObject,
