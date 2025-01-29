@@ -6,6 +6,18 @@
 1. Make a small `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID UsageID=0x6B query.
 1. Make an alternative full `Battery` driver that _also_ parses the `CycleCount` parameter.
 
+
+## Driver development resources
+[Writing Battery Miniclass Drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers)
+
+[DriverEntry](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/driverentry-for-kmdf-drivers) signature:
+```
+NTSTATUS DriverEntry(
+  _In_ PDRIVER_OBJECT  DriverObject,
+  _In_ PUNICODE_STRING RegistryPath
+);
+```
+
 ## HidBatt driver details
 HidBatt.inf (from Windows 10 22H2):  
 ```
@@ -81,14 +93,3 @@ Kernel-mode `HidP_Xxx` functions:
 * [HidP_GetValueCaps](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getvaluecaps)
 
 User-mode `HidD_Xxx` functions are _not_ available from drivers.
-
-## Driver development resources
-[Writing Battery Miniclass Drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers)
-
-[DriverEntry](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/driverentry-for-kmdf-drivers) signature:
-```
-NTSTATUS DriverEntry(
-  _In_ PDRIVER_OBJECT  DriverObject,
-  _In_ PUNICODE_STRING RegistryPath
-);
-```
