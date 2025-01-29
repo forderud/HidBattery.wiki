@@ -25,8 +25,8 @@ User-mode `HidD_Xxx` functions are _not_ available from drivers.
 
 ## Ideas
 1. Ask Microsoft to improve their HidBatt driver.
-1. Make a `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID Usage query.
-1. Make an alternative HidBatt `Battery` driver that _also_ parses the `CycleCount` parameter.
+1. Make a small `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID Usage query.
+1. Make an alternative full HidBatt `Battery` driver that _also_ parses the `CycleCount` parameter.
 
 ## HidBatt.inf
 ```
