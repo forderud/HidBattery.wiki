@@ -80,7 +80,7 @@ SERVICE_DEMAND_START     = 3
 SERVICE_ERROR_NORMAL     = 1
 ```
 
-The corresponding `HidBatt.sys` file has version 10.0.19041.1 and was signed by Microsoft on 2019-12-07.
+The corresponding `HidBatt.sys` 38.5 KB file has version 10.0.19041.1 and was signed by Microsoft on 2019-12-07.
 
 
 ### Windows 11 24H2
