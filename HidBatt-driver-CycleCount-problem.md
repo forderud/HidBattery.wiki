@@ -19,6 +19,8 @@ NTSTATUS DriverEntry(
 ```
 
 ## HidBatt driver details
+
+### Windows 10 22H2
 HidBatt.inf (from Windows 10 22H2):  
 ```
 [Version]
