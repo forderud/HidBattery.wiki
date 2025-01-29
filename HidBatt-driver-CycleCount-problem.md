@@ -21,7 +21,7 @@ NTSTATUS DriverEntry(
 ## HidBatt driver details
 
 ### Windows 10 22H2
-HidBatt.inf (from Windows 10 22H2):  
+HidBatt.inf:  
 ```
 [Version]
 Signature="$WINDOWS NT$"
@@ -84,7 +84,7 @@ The corresponding `HidBatt.sys` file has version 10.0.19041.1 and was signed by 
 
 
 ### Windows 11 24H2
-HidBatt.inf (from Windows 11 24H2):  
+HidBatt.inf:  
 ```
 [Version]
 Signature="$WINDOWS NT$"
