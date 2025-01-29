@@ -38,6 +38,3 @@ cl /P /EP /I "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\km" hi
 Remove all __declspecs -> `__declspec\([^\)]+\)+` (Replace with empty string)
 
 From Ghidra, select "File" -> "Parse C Source". Then make a new configuration that only includes `hidp_types.i`, select "x86 default 64 Visual Studio" as architecture. Press "Parse to File..." and create a new `hidp_types.gdt` file.
-
-## Battery driver
-[Writing Battery Miniclass Drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/battery/writing-battery-miniclass-drivers)
