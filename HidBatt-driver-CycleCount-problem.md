@@ -1,8 +1,8 @@
-**Problem**: The HidBatt driver doesn't seem to parse the `CycleCount` parameter.
+**Problem**: The HidBatt driver doesn't seem to parse the `CycleCount` & `Temperature` parameters.
 
 
 ## Ideas
-1. Ask Microsoft to improve their HidBatt driver.
+1. Ask Microsoft to improve their HidBatt driver: https://aka.ms/AAu4w9g , https://aka.ms/AAu4w8p
 1. Make a small `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID UsageID=0x6B query.
 1. Make an alternative full `Battery` driver that _also_ parses the `CycleCount` parameter.
 
