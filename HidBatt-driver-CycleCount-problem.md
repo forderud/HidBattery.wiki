@@ -83,7 +83,7 @@ SERVICE_ERROR_NORMAL     = 1
 The corresponding `HidBatt.sys` file has version 10.0.19041.1 and was signed by Microsoft on 2019-12-07.
 
 
-### HID functions called
+### HID functions called (based on Win10 22H2 version)
 Kernel-mode `HidP_Xxx` functions:
 * [HidP_GetCaps](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getcaps) - get HID collection capabilities
 * [HidP_GetLinkCollectionNodes](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/hidpi/nf-hidpi-hidp_getlinkcollectionnodes)
