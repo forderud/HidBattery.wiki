@@ -4,7 +4,7 @@
 ## Ideas
 1. Ask Microsoft to improve their HidBatt driver.
 1. Make a small `Battery` upper filter driver for intercepting `IOCTL_BATTERY_QUERY_INFORMATION` calls with `BatteryInformation` and adjust the reported `CycleCount` based on a HID UsageID=0x6B query.
-1. Make an alternative full HidBatt `Battery` driver that _also_ parses the `CycleCount` parameter.
+1. Make an alternative full `Battery` driver that _also_ parses the `CycleCount` parameter.
 
 ## HidBatt driver details
 HidBatt.inf (from Windows 10 22H2):  
