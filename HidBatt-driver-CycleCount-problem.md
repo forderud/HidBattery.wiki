@@ -9,7 +9,6 @@
 ## HidBatt driver details
 HidBatt.inf (from Windows 10 22H2):  
 ```
-
 [Version]
 Signature="$WINDOWS NT$"
 Class=Battery
@@ -66,6 +65,9 @@ SERVICE_KERNEL_DRIVER    = 1
 SERVICE_DEMAND_START     = 3
 SERVICE_ERROR_NORMAL     = 1
 ```
+
+The corresponding `HidBatt.sys` file has version 10.0.19041.1 and was signed by Microsoft on 2019-12-07.
+
 
 ### HID functions called
 Kernel-mode `HidP_Xxx` functions:
