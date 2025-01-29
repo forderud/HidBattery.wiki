@@ -144,7 +144,7 @@ SERVICE_DEMAND_START     = 3
 SERVICE_ERROR_NORMAL     = 1
 ```
 
-The corresponding `HidBatt.sys` file has version 10.0.26100.1150 and was signed by Microsoft on 2024-07-03.
+The corresponding `HidBatt.sys` 73.4 KB file has version 10.0.26100.1150 and was signed by Microsoft on 2024-07-03.
 
 
 ### HID functions called (based on Win10 22H2 version)
