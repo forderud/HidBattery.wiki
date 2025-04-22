@@ -1,4 +1,4 @@
-Extracts from the HID specification https://www.usb.org/sites/default/files/hid1_11.pdf "**6.2.2.4 Main Items**":  
+Extracts from the [Device Class Definition for Human Interface Devices (HID)](https://www.usb.org/sites/default/files/hid1_11.pdf) specification "**6.2.2.4 Main Items**":  
 ![image](https://github.com/user-attachments/assets/b9f9abb2-80ac-4701-9fdf-52f819904b38)  
 
 ## Field descriptions
